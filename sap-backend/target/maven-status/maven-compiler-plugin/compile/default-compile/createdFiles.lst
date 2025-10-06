@@ -1,0 +1,8 @@
+com/example/sap/model/SapMaterialResponse.class
+com/example/sap/service/JsonUtils.class
+com/example/sap/model/SapMaterialResponse$D.class
+com/example/sap/api/MaterialController.class
+com/example/sap/model/Material.class
+com/example/sap/SapBackendApplication.class
+com/example/sap/model/SapMaterialResponse$Result.class
+com/example/sap/service/SapMaterialService.class
